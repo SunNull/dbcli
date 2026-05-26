@@ -1,0 +1,9 @@
+config.json
+bin/
+obj/
+.vs/
+Properties/
+*.user
+skill/dbcli/scripts/dbcli.exe
+Tests/bin/
+Tests/obj/

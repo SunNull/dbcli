@@ -1,0 +1,13 @@
+{
+  "Default": "dameng",
+  "Connections": {
+    "dameng": {
+      "Type": "Dameng",
+      "Server": "127.0.0.1",
+      "Port": 5236,
+      "User": "SYSDBA",
+      "Password": "your_password",
+      "Database": "YOUR_SCHEMA"
+    }
+  }
+}
